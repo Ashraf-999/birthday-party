@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://c2f4ke4dvtgqt"]
+
+[ext_resource type="Script" uid="uid://kmjmxutghxkx" path="res://Script/scene_4.gd" id="1_ljimb"]
+[ext_resource type="Texture2D" uid="uid://capf3eww5hqvs" path="res://Images/Pink Nezuko Anime Wall Art.png" id="2_5qskr"]
+[ext_resource type="Texture2D" uid="uid://c0m46d4vy6ym" path="res://Images/Colourful Birthday Party Table Setup.png" id="2_ljimb"]
+[ext_resource type="Script" uid="uid://ctwkhku0begnx" path="res://Script/character_body_2d.gd" id="3_5qskr"]
+[ext_resource type="Texture2D" uid="uid://dbl0vk1i2qtul" path="res://Images/Anoymous.jpg" id="5_17hav"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5h11f"]
+size = Vector2(81, 110)
+
+[node name="Scene4" type="Node2D" unique_id=948617869]
+script = ExtResource("1_ljimb")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1763975954]
+position = Vector2(580.5, 332.88425)
+scale = Vector2(1.0846367, 0.4701027)
+texture = ExtResource("2_5qskr")
+
+[node name="Table" type="Sprite2D" parent="." unique_id=1140540661]
+position = Vector2(592, 457.99997)
+scale = Vector2(0.63697857, 0.4244645)
+texture = ExtResource("2_ljimb")
+
+[node name="BirthdayPerson" type="CharacterBody2D" parent="." unique_id=2111944204]
+position = Vector2(519, -107)
+script = ExtResource("3_5qskr")
+
+[node name="Character" type="Sprite2D" parent="BirthdayPerson" unique_id=1968967275]
+position = Vector2(76.5, 445.5)
+scale = Vector2(0.09209105, 0.10186007)
+texture = ExtResource("5_17hav")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BirthdayPerson" unique_id=1038433772]
+position = Vector2(75.5, 444)
+shape = SubResource("RectangleShape2D_5h11f")
+
+[node name="OwnerOfTheGame" type="Sprite2D" parent="." unique_id=31343860]
+position = Vector2(730.5, 373.5)
+scale = Vector2(0.10700006, 0.13900003)
+texture = ExtResource("5_17hav")
+
+[node name="Label" type="Label" parent="." unique_id=1599718438]
+visible = false
+offset_left = 272.0
+offset_top = 613.0
+offset_right = 955.0
+offset_bottom = 662.0
+text = "In this part, I will have my personal recording, but due to some privacy, it is not available"
+metadata/_edit_use_anchors_ = true
+
+[node name="CustomAudio" type="AudioStreamPlayer" parent="." unique_id=301352917]
+volume_db = 1.0

@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://nhscxrcc86ji"]
+
+[ext_resource type="Texture2D" uid="uid://vblxli1of6d0" path="res://Images/images.jpg" id="1_1ibul"]
+[ext_resource type="FontFile" uid="uid://deaqvnagvtis6" path="res://Font/Lobster/Lobster-Regular.ttf" id="2_ossja"]
+[ext_resource type="Script" uid="uid://csuxvtwm5mfcu" path="res://Script/page_changer.gd" id="3_ossja"]
+
+[node name="Scene2" type="Node2D" unique_id=1978593004]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1803832295]
+position = Vector2(579.5, 326.5)
+scale = Vector2(6.464481, 2.3745456)
+texture = ExtResource("1_1ibul")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1924057887]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1216083324]
+anchors_preset = -1
+anchor_left = -0.0026041667
+anchor_right = -0.0026041667
+anchor_bottom = 0.6404321
+offset_left = 17.0
+offset_top = 51.0
+offset_right = 1175.0
+offset_bottom = 214.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_ossja")
+theme_override_font_sizes/font_size = 64
+text = "[Personal Text]
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="." unique_id=1251006366]
+offset_left = 993.0
+offset_top = 581.0
+offset_right = 1482.3972
+offset_bottom = 764.0
+rotation = 6.2681913
+scale = Vector2(0.3, 0.3)
+theme_override_font_sizes/font_size = 128
+text = "Next"
+script = ExtResource("3_ossja")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

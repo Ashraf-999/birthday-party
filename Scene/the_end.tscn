@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dxny4jl7e4o2r"]
+
+[node name="TheEnd" type="Node2D" unique_id=510397630]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2051803062]
+position = Vector2(587.5, 338)
+scale = Vector2(1.0717571, 0.4630269)
+
+[node name="ColorRect" type="ColorRect" parent="Sprite2D" unique_id=34970727]
+offset_left = -607.8803
+offset_top = -794.7702
+offset_right = 565.8931
+offset_bottom = 701.1871
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=282109071]
+offset_left = 339.0
+offset_top = 244.0
+offset_right = 832.0
+offset_bottom = 419.0
+theme_override_font_sizes/font_size = 128
+text = "The End"

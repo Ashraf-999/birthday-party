@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://bq7bqdyar6dl3"]
+
+[ext_resource type="Texture2D" uid="uid://capf3eww5hqvs" path="res://Images/Pink Nezuko Anime Wall Art.png" id="1_vfby6"]
+[ext_resource type="Texture2D" uid="uid://c0m46d4vy6ym" path="res://Images/Colourful Birthday Party Table Setup.png" id="2_eqdta"]
+[ext_resource type="Script" uid="uid://ctwkhku0begnx" path="res://Script/character_body_2d.gd" id="3_eqdta"]
+[ext_resource type="Texture2D" uid="uid://dbl0vk1i2qtul" path="res://Images/Anoymous.jpg" id="4_iqd6w"]
+[ext_resource type="Script" uid="uid://p51srxqh7skh" path="res://Script/movement.gd" id="5_1u5bn"]
+[ext_resource type="Script" uid="uid://w4wjg3blhyoq" path="res://Script/song_player.gd" id="12_vfby6"]
+[ext_resource type="AudioStream" uid="uid://d3mrnhclrn8rh" path="res://Sound/mojihaza-happy-birthday-celebration-happy-birthday-to-you-363137.mp3" id="13_md6dp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5h11f"]
+size = Vector2(81, 110)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bx8n8"]
+size = Vector2(51, 72)
+
+[node name="Scene3" type="Node2D" unique_id=948617869]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1763975954]
+position = Vector2(580, 332.88425)
+scale = Vector2(1.0855565, 0.4701027)
+texture = ExtResource("1_vfby6")
+
+[node name="Table" type="Sprite2D" parent="." unique_id=1140540661]
+position = Vector2(592, 457.99997)
+scale = Vector2(0.63697857, 0.4244645)
+texture = ExtResource("2_eqdta")
+
+[node name="BirthdayPerson" type="CharacterBody2D" parent="." unique_id=2111944204]
+position = Vector2(-5, 153)
+script = ExtResource("3_eqdta")
+
+[node name="Character" type="Sprite2D" parent="BirthdayPerson" unique_id=1968967275]
+position = Vector2(77.99999, 444.50003)
+scale = Vector2(0.088840716, 0.100088574)
+texture = ExtResource("4_iqd6w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BirthdayPerson" unique_id=1038433772]
+position = Vector2(75.5, 444)
+shape = SubResource("RectangleShape2D_5h11f")
+
+[node name="Movement" type="CanvasLayer" parent="BirthdayPerson" unique_id=688489510]
+visible = false
+script = ExtResource("5_1u5bn")
+
+[node name="W" type="Button" parent="BirthdayPerson/Movement" unique_id=1174127622]
+offset_left = 993.0
+offset_top = 457.0
+offset_right = 1017.0
+offset_bottom = 488.0
+scale = Vector2(1.962837, 1.96)
+text = "W"
+metadata/_edit_use_anchors_ = true
+
+[node name="S" type="Button" parent="BirthdayPerson/Movement" unique_id=1905289021]
+offset_left = 992.0
+offset_top = 520.0
+offset_right = 1016.0
+offset_bottom = 551.0
+scale = Vector2(1.962837, 1.96)
+text = "S"
+metadata/_edit_use_anchors_ = true
+
+[node name="D" type="Button" parent="BirthdayPerson/Movement" unique_id=1267870436]
+offset_left = 1047.0
+offset_top = 520.0
+offset_right = 1071.0
+offset_bottom = 551.0
+scale = Vector2(1.962837, 1.96)
+text = "D"
+metadata/_edit_use_anchors_ = true
+
+[node name="A" type="Button" parent="BirthdayPerson/Movement" unique_id=1566474803]
+offset_left = 941.0
+offset_top = 520.0
+offset_right = 960.0
+offset_bottom = 551.0
+scale = Vector2(2.446307, 1.8951844)
+text = "A
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="." unique_id=1599718438]
+offset_left = 441.0
+offset_top = 612.0
+offset_right = 708.0
+offset_bottom = 649.0
+text = "Hint: Get to the middle using wasd"
+
+[node name="SongPlayer" type="Area2D" parent="." unique_id=6303387]
+script = ExtResource("12_vfby6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SongPlayer" unique_id=989505769]
+position = Vector2(593, 355)
+shape = SubResource("RectangleShape2D_bx8n8")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=301352917]
+stream = ExtResource("13_md6dp")
+
+[node name="character" type="Node2D" parent="." unique_id=511240291]
+
+[node name="Character2" type="Sprite2D" parent="character" unique_id=1957112160]
+position = Vector2(498, 366)
+scale = Vector2(0.074409544, 0.07723304)
+texture = ExtResource("4_iqd6w")
+
+[node name="Character5" type="Sprite2D" parent="character" unique_id=246658968]
+position = Vector2(402.51602, 373.77164)
+scale = Vector2(0.08430225, 0.08939774)
+texture = ExtResource("4_iqd6w")
+
+[node name="Character6" type="Sprite2D" parent="character" unique_id=794300564]
+position = Vector2(312.67322, 404.9292)
+scale = Vector2(0.09465353, 0.10614159)
+texture = ExtResource("4_iqd6w")
+
+[node name="Character8" type="Sprite2D" parent="character" unique_id=922733803]
+position = Vector2(202.5, 405.99997)
+scale = Vector2(0.089, 0.12999998)
+texture = ExtResource("4_iqd6w")
+
+[node name="Character3" type="Sprite2D" parent="character" unique_id=31343860]
+position = Vector2(716.5, 350.99997)
+scale = Vector2(0.095, 0.09599999)
+texture = ExtResource("4_iqd6w")
+
+[node name="Character4" type="Sprite2D" parent="character" unique_id=1358227881]
+position = Vector2(822, 371)
+scale = Vector2(0.08399999, 0.102)
+texture = ExtResource("4_iqd6w")
+
+[node name="Character7" type="Sprite2D" parent="character" unique_id=1215481607]
+position = Vector2(913.24536, 396)
+scale = Vector2(0.08249063, 0.11324785)
+texture = ExtResource("4_iqd6w")
+
+[connection signal="ready" from="BirthdayPerson/Movement" to="BirthdayPerson/Movement" method="_on_ready"]
+[connection signal="button_down" from="BirthdayPerson/Movement/W" to="BirthdayPerson/Movement" method="_on_w_button_down"]
+[connection signal="button_up" from="BirthdayPerson/Movement/W" to="BirthdayPerson/Movement" method="_on_w_button_up"]
+[connection signal="button_down" from="BirthdayPerson/Movement/S" to="BirthdayPerson/Movement" method="_on_s_button_down"]
+[connection signal="button_up" from="BirthdayPerson/Movement/S" to="BirthdayPerson/Movement" method="_on_s_button_up"]
+[connection signal="button_down" from="BirthdayPerson/Movement/D" to="BirthdayPerson/Movement" method="_on_d_button_down"]
+[connection signal="button_up" from="BirthdayPerson/Movement/D" to="BirthdayPerson/Movement" method="_on_d_button_up"]
+[connection signal="button_down" from="BirthdayPerson/Movement/A" to="BirthdayPerson/Movement" method="_on_a_button_down"]
+[connection signal="button_up" from="BirthdayPerson/Movement/A" to="BirthdayPerson/Movement" method="_on_a_button_up"]
+[connection signal="body_entered" from="SongPlayer" to="SongPlayer" method="_on_body_entered"]

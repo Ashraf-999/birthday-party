@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://d1icmt2nlegle"]
 
 [ext_resource type="Texture2D" uid="uid://vblxli1of6d0" path="res://Images/images.jpg" id="1_1ob4t"]
+[ext_resource type="FontFile" uid="uid://deaqvnagvtis6" path="res://Font/Lobster/Lobster-Regular.ttf" id="2_8dncp"]
+[ext_resource type="Script" uid="uid://csuxvtwm5mfcu" path="res://Script/page_changer.gd" id="3_3mn8j"]
 
 [node name="Scene1" type="Node2D" unique_id=1978593004]
 
@@ -8,3 +10,48 @@
 position = Vector2(579.5, 326.5)
 scale = Vector2(6.464481, 2.3745456)
 texture = ExtResource("1_1ob4t")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1924057887]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1216083324]
+offset_left = -6.0
+offset_top = 56.0
+offset_right = 1152.0
+offset_bottom = 219.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_8dncp")
+theme_override_font_sizes/font_size = 64
+text = "Happy Birthday
+"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Label2" type="Label" parent="CanvasLayer" unique_id=50769142]
+offset_left = -7.0
+offset_top = 229.0
+offset_right = 1151.0
+offset_bottom = 552.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_8dncp")
+theme_override_font_sizes/font_size = 128
+text = "[Cousin's name]
+"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="." unique_id=2111874774]
+offset_left = 993.0
+offset_top = 581.0
+offset_right = 1482.3972
+offset_bottom = 764.0
+rotation = 6.2681913
+scale = Vector2(0.3, 0.3)
+theme_override_font_sizes/font_size = 128
+text = "Next"
+script = ExtResource("3_3mn8j")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
